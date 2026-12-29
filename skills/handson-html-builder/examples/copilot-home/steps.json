@@ -1,0 +1,87 @@
+{
+  "title": "Microsoft 365 Copilot 핸즈온 – 첫 질문까지",
+  "lang": "ko",
+  "steps": [
+    {
+      "id": "intro", "screen": "home",
+      "title": "Copilot 첫 사용 핸즈온",
+      "text": "화면을 직접 클릭하며 <b>Copilot에서 질문하고 답변을 확인하는 흐름</b>을 3분 안에 익혀 봅니다.<br>이 화면은 학습용 모의(Mock) UI이며 개인정보는 가상 데이터입니다."
+    },
+    {
+      "id": "nav", "target": "[data-hs=nav]", "placement": "right",
+      "title": "왼쪽 메뉴",
+      "text": "<b>새로 만들기</b>로 새 대화를 시작하고, <b>검색·라이브러리·플러그 인·자동화</b>로 기능을 이동합니다."
+    },
+    {
+      "id": "recent", "target": "[data-hs=recent]", "placement": "right",
+      "title": "최근 항목",
+      "text": "지난 대화가 자동 저장됩니다. 항목을 누르면 <b>이전 맥락 그대로 이어서</b> 질문할 수 있어요."
+    },
+    {
+      "id": "mode", "target": "[data-hs=topbar-mode]", "placement": "bottom", "radius": 10,
+      "title": "데이터 범위와 모델 선택",
+      "text": "<b>Work IQ</b>는 메일·Teams·파일 등 업무 데이터를 근거로 답하는 모드입니다. <b>자동</b>은 질문에 맞는 모델을 Copilot이 고릅니다."
+    },
+    {
+      "id": "toggle", "target": "[data-hs=mode-toggle]", "placement": "bottom", "padding": 4, "radius": 10,
+      "title": "채팅과 Cowork",
+      "text": "<b>채팅</b>은 질문·답변, <b>Cowork</b>는 여러 단계를 Copilot에게 맡겨 실행하는 작업용 모드입니다."
+    },
+    {
+      "id": "chips", "target": "[data-hs=chips]", "placement": "top", "radius": 14,
+      "title": "추천 프롬프트",
+      "text": "무엇을 물어볼지 막막하면 추천 주제를 눌러 시작하세요."
+    },
+    {
+      "id": "type", "target": "[data-hs=composer]", "action": "type", "placement": "bottom", "radius": 24,
+      "typeText": "너는 영업 지원 담당자야. 다음 주 고객사 방문 일정을 요약해줘. 날짜별 표로 정리해줘.",
+      "promptParts": [
+        { "tag": "역할", "match": "너는 영업 지원 담당자야.", "text": "Copilot이 어떤 입장에서 답할지 정해 줍니다." },
+        { "tag": "요청 내용", "match": "다음 주 고객사 방문 일정을 요약해줘.", "text": "무엇을 해 달라는 것인지, 기간과 대상을 함께 적습니다." },
+        { "tag": "답변 형식", "match": "날짜별 표로 정리해줘.", "text": "결과를 어떤 모양으로 받을지 정해 줍니다." }
+      ],
+      "title": "질문 입력",
+      "text": "업무 요청을 <b>평소 말하듯</b> 입력합니다. 구체적일수록 답변이 정확해져요."
+    },
+    {
+      "id": "send", "target": "[data-hs=send]", "action": "click", "placement": "top", "padding": 6, "radius": 99,
+      "title": "전송",
+      "text": "입력하면 마이크 자리에 <b>전송 버튼</b>이 나타납니다. 눌러서 질문을 보내세요."
+    },
+    {
+      "id": "working", "screen": "chat", "action": "watch", "tipAt": "top-right", "title": "Copilot이 작업하는 중",
+      "text": "답변이 만들어지는 동안 Copilot이 <b>무엇을 하는지</b> 단계별로 보여 줍니다.",
+      "notes": [
+        { "at": 300, "target": "[data-hs=answer-body]", "text": "요청을 읽고 필요한 일정을 찾습니다." },
+        { "at": 3800, "target": "[data-hs=sources]", "text": "Outlook 일정과 Teams 대화를 근거로 모읍니다." },
+        { "at": 7300, "target": "[data-hs=answer-body]", "text": "찾은 내용을 날짜별 표로 정리합니다." }
+      ],
+      "duration": 11000, "doneText": "답변이 완성되었습니다. 다음 단계에서 내용을 확인하세요."
+    },
+    {
+      "id": "answer", "screen": "chat", "target": "[data-hs=answer-body]", "placement": "right", "padding": 12,
+      "title": "답변 확인",
+      "text": "Copilot이 <b>내 일정과 메시지를 근거로</b> 답변을 정리했습니다. 번호 옆 <b>작은 원 숫자</b>는 근거 출처입니다."
+    },
+    {
+      "id": "sources", "target": "[data-hs=sources]", "placement": "right", "radius": 12,
+      "title": "출처로 검증",
+      "text": "답변의 근거가 된 <b>Outlook 일정·Teams 채팅</b>입니다. 중요한 내용은 출처를 열어 꼭 확인하세요."
+    },
+    {
+      "id": "actions", "target": "[data-hs=actions]", "placement": "right", "radius": 10,
+      "title": "복사, 평가, 공유",
+      "text": "답변을 <b>복사</b>하거나 <b>좋아요/싫어요</b>로 평가하고 다른 사람과 <b>공유</b>할 수 있습니다. 평가는 품질 개선에 쓰입니다."
+    },
+    {
+      "id": "followup", "target": "[data-hs=composer-chat]", "placement": "top", "radius": 22,
+      "title": "이어서 질문",
+      "text": "같은 대화에서 <b>“메일 초안으로 써줘”</b>처럼 후속 요청을 하면 앞의 맥락을 기억해 이어갑니다."
+    },
+    {
+      "id": "outro",
+      "title": "수고하셨습니다",
+      "text": "질문 → 답변 → 출처 확인 → 후속 질문, 이 흐름이 Copilot 기본 사용법입니다."
+    }
+  ]
+}

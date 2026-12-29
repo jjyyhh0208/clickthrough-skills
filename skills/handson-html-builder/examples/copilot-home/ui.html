@@ -1,0 +1,308 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-grid" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="5" cy="5" r="1.3"/><circle cx="12" cy="5" r="1.3"/><circle cx="19" cy="5" r="1.3"/><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/><circle cx="5" cy="19" r="1.3"/><circle cx="12" cy="19" r="1.3"/><circle cx="19" cy="19" r="1.3"/></g></symbol>
+    <symbol id="i-compose" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4.5H7A2.5 2.5 0 0 0 4.5 7v10A2.5 2.5 0 0 0 7 19.5h10a2.5 2.5 0 0 0 2.5-2.5v-4"/><path d="M8.5 12.5l2.2 2.2 5-6"/></g><circle cx="18.5" cy="5.5" r="2.4" fill="currentColor"/></symbol>
+    <symbol id="i-panel" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3.5" y="4.5" width="17" height="15" rx="3.5"/><path d="M10 4.5v15"/></g></symbol>
+    <symbol id="i-plus-fill" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M12 7.5v9M7.5 12h9" style="stroke:var(--inv,#2f2f2f)" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></g></symbol>
+    <symbol id="i-library" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="4" height="16" rx="1"/><rect x="9.5" y="4" width="4" height="16" rx="1"/><path d="M15.8 6.2l3.6-1 3 13.6-3.6 1z"/></g></symbol>
+    <symbol id="i-plugin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.5a2 2 0 0 1 4 0V6h4a1 1 0 0 1 1 1v4h-1.5a2 2 0 0 0 0 4H18v4a1 1 0 0 1-1 1h-4v-1.5a2 2 0 0 0-4 0V20H5a1 1 0 0 1-1-1v-4h1.5a2 2 0 0 0 0-4H4V7a1 1 0 0 1 1-1h4z"/></g></symbol>
+    <symbol id="i-loop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12V9.5A3.5 3.5 0 0 1 8 6h11l-3-3"/><path d="M19.5 12v2.5A3.5 3.5 0 0 1 16 18H5l3 3"/></g></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3.5 7A1.5 1.5 0 0 1 5 5.5h4l2 2.2h8A1.5 1.5 0 0 1 20.5 9v8.5A1.5 1.5 0 0 1 19 19H5a1.5 1.5 0 0 1-1.5-1.5z"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 2.6v5.6c0 4.4-3.1 7.9-7.5 9.8-4.4-1.9-7.5-5.4-7.5-9.8V5.6z"/><path d="M8.7 12l2.4 2.4 4.3-4.7"/></g></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.5c4.7 0 8 2.8 8 6.5s-3.3 6.5-8 6.5c-.9 0-1.7-.1-2.5-.3L5 19.5l1-3.4C4.7 15 4 13.100 4 11c0-3.700 3.300-6.500 8-6.500z"/></g></symbol>
+    <symbol id="i-dots" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></g></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M6 11.5a6 6 0 0 0 12 0M12 17.5V21"/></g></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M5 10v4M8.5 7v10M12 4v16M15.500 8v8M19 10v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M12 17V8M8 11.800L12 8l4 3.800" fill="none" style="stroke:var(--inv,#1d1d1d)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 3.500v2.200M12 18.300v2.200M3.500 12h2.200M18.300 12h2.200M6 6l1.600 1.600M16.400 16.400L18 18M6 18l1.600-1.600M16.400 7.600L18 6"/></g></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="8.500" y="8.500" width="10" height="11" rx="2"/><path d="M15.500 8.500V6.500a2 2 0 0 0-2-2h-6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1"/></g></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M8 11v8H5.500v-8zM8 11l3.500-6.500c1.300 0 2 .9 1.800 2.200L12.800 9.500h4.700a1.800 1.800 0 0 1 1.800 2.100l-1 5.800a2 2 0 0 1-2 1.600H8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M8 13V5h-2.500v8zM8 13l3.500 6.500c1.300 0 2-.9 1.800-2.200L12.800 14.500h4.700a1.800 1.800 0 0 0 1.800-2.100l-1-5.800a2 2 0 0 0-2-1.600H8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4.500M8 8l4-4 4 4"/><path d="M5.500 12.500V18a1.500 1.500 0 0 0 1.500 1.500h10a1.500 1.500 0 0 0 1.500-1.500v-5.500"/></g></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="3.500" y="5.500" width="17" height="13" rx="2"/><path d="M4 7l8 6 8-6"/></g></symbol>
+    <symbol id="i-teams" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="3.500" y="6" width="11" height="12" rx="2"/><path d="M7 10h4M9 10v5"/><circle cx="17.500" cy="8" r="2"/><path d="M15.500 12.500h4a1.500 1.500 0 0 1 1.500 1.500v2.500a3.500 3.500 0 0 1-5.500 2.500"/></g></symbol>
+  </defs>
+</svg>
+
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#232323;color:#e8e8e8;font-family:"Segoe UI","Malgun Gothic",system-ui,sans-serif;font-size:14px;overflow:hidden}
+.ic{width:18px;height:18px;flex:none;display:block}
+button{font:inherit;color:inherit}
+.app{display:flex;height:100vh;min-height:520px}
+
+/* sidebar */
+.sb{width:227px;flex:none;background:#202020;border-right:1px solid #333;display:flex;flex-direction:column;padding:0 8px;position:relative}
+.sb-head{height:43px;display:flex;align-items:center;justify-content:space-between;padding:0 6px}
+.logo{font-size:20px;font-weight:500;letter-spacing:-.2px;color:#f2f2f2}
+.sb-head .tools{display:flex;gap:11px;color:#cfcfcf}
+.sb-head .ic{width:17px;height:17px}
+.tabs{display:flex;margin:4px 0 9px;background:#2a2a2a;border-radius:10px;padding:2px;height:27px}
+.tabs div{flex:1;display:flex;align-items:center;justify-content:center;font-size:13px;color:#cfcfcf;border-radius:8px}
+.tabs .on{background:#1a1a1a;color:#fff;border:1px solid #3a3a3a}
+.nav{display:flex;flex-direction:column;gap:0}
+.nav-i{display:flex;align-items:center;gap:9px;height:29px;padding:0 8px;border-radius:9px;color:#e6e6e6;white-space:nowrap}
+.nav-i.on{background:#2f2f2f}
+.nav-i:hover{background:#292929}
+.lbl{font-size:11.5px;color:#9a9a9a;margin:18px 0 6px;padding:0 8px}
+.pin-ic{width:18px;height:18px;border-radius:50%;flex:none}
+.recent{flex:1;overflow:hidden;display:flex;flex-direction:column}
+.rec{height:29px;line-height:29px;padding:0 8px;white-space:nowrap;overflow:hidden;color:#d6d6d6;-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent 100%);mask-image:linear-gradient(90deg,#000 82%,transparent 100%)}
+.rec.b{font-weight:700;color:#f2f2f2}
+.rec.m{color:#8f8f8f}
+.me{display:flex;align-items:center;gap:8px;height:56px;padding:0 6px 4px;margin-top:4px}
+.av{width:27px;height:27px;border-radius:50%;flex:none;overflow:hidden;background:#3a4256}
+.me-t{flex:1;line-height:1.25;min-width:0}
+.me-n{font-size:13px;color:#f0f0f0;display:flex;gap:5px;align-items:center}
+.me-n em{font-style:normal;font-size:10px;background:#d9d9d9;color:#222;border-radius:4px;padding:0 4px;font-weight:700}
+.me-s{font-size:11px;color:#8f8f8f}
+
+/* main */
+.mn{flex:1;min-width:0;display:flex;flex-direction:column;position:relative}
+.title{height:43px;border-bottom:1px solid #333;display:flex;justify-content:flex-end;align-items:center;flex:none}
+.wc{width:46px;height:43px;display:flex;align-items:center;justify-content:center;color:#ddd}
+.wc svg{width:11px;height:11px}
+.top{height:43px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;flex:none}
+.top-l{display:flex;align-items:center;gap:22px;font-size:15px}
+.top-l .mode{display:flex;align-items:center;gap:2px;cursor:pointer}
+.top-l .mode .ic{width:14px;height:14px;margin-top:2px}
+.mode{position:relative}
+.mode .l2{display:none}
+.mode.hs-on .l1{display:none}
+.mode.hs-on .l2{display:inline}
+.model-menu{display:none;position:absolute;top:calc(100% + 8px);left:-10px;width:270px;background:#2b2b2b;border:1px solid #444;border-radius:14px;padding:6px;z-index:5;box-shadow:0 10px 30px rgba(0,0,0,.5);cursor:default}
+.model-menu.hs-on{display:block}
+.mm-h{font-size:11.5px;color:#9a9a9a;padding:6px 10px 4px}
+.mm-i{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;border-radius:9px;cursor:pointer}
+.mm-i:hover,.mm-i.sel{background:#363636}
+.mm-i b{display:block;font-weight:600;font-size:14px;color:#f2f2f2}
+.mm-i small{display:block;font-size:12px;color:#9a9a9a;margin-top:1px}
+.mm-i .chk{color:#cfcfcf}
+.top-r{display:flex;gap:16px;color:#d4d4d4;align-items:center}
+.top-r .shield{color:#4ec27b}
+.top-r .ic{width:19px;height:19px}
+.stage{flex:1;position:relative;min-height:0}
+.screen{position:absolute;inset:0;display:none}
+.screen.active{display:flex;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* composer */
+.col{width:680px;max-width:calc(100% - 48px)}
+.composer{background:#2a2a2a;border:1px solid #3b3b3b;border-radius:24px;padding:12px 16px 10px;height:93px;display:flex;flex-direction:column;justify-content:space-between}
+.composer.sm{height:auto;min-height:72px;border-radius:22px}
+.ph{font-size:15px;line-height:22px;color:#a3a3a3;min-height:22px;word-break:break-all}
+.ph:empty::before{content:attr(data-placeholder)}
+.ph.has-text{color:#f0f0f0}
+.crow{display:flex;align-items:center;justify-content:space-between}
+.crow-l{display:flex;align-items:center;gap:10px}
+.plus{color:#ccc;margin-left:2px}
+.seg{display:flex;background:#1f1f1f;border-radius:10px;padding:2px;height:28px}
+.seg div{padding:0 14px;display:flex;align-items:center;font-size:14px;color:#cfcfcf;border-radius:8px}
+.seg .on{background:#2b2b2b;color:#fff;border:1px solid #444;font-weight:600}
+.crow-r{display:flex;align-items:center;gap:14px;color:#d0d0d0}
+.crow-r .ic{width:19px;height:19px}
+.send{display:none;color:#f2f2f2;cursor:pointer}
+.send .ic{width:26px;height:26px}
+.composer:has(.ph.has-text) .send{display:block}
+.composer:has(.ph.has-text) .wave{display:none}
+.composer:has(.ph.has-text) .mic{display:none}
+
+/* home */
+.home{align-items:center;justify-content:center;flex-direction:column;padding-bottom:12px}
+.home h1{width:680px;max-width:calc(100% - 48px);margin:0 0 28px;padding-left:17px;font-family:Georgia,"Batang","Noto Serif KR",serif;font-weight:400;font-size:29px;color:#f3f3f3}
+.chips{width:680px;max-width:calc(100% - 48px);display:flex;gap:10px;margin-top:38px;align-items:center}
+.chip{height:37px;padding:0 13px;border:1px solid #444;border-radius:14px;display:flex;align-items:center;font-size:14px;color:#e2e2e2;white-space:nowrap}
+.chip:hover{background:#2a2a2a}
+.chips .more{color:#bbb;padding:0 6px}
+
+/* chat */
+.chat{flex-direction:column;align-items:center}
+.scroll{flex:1;width:100%;overflow:auto;display:flex;flex-direction:column;align-items:center;padding:16px 0}
+.msgs{width:680px;max-width:calc(100% - 48px)}
+.u{display:flex;justify-content:flex-end;margin-bottom:22px}
+.u div{background:#333;border-radius:18px;padding:10px 16px;max-width:78%;font-size:15px;line-height:1.5}
+.a{font-size:15px;line-height:1.65;color:#ececec}
+.a p{margin:0 0 12px}
+.a ol{margin:0 0 14px;padding-left:22px}
+.a li{margin-bottom:8px}
+.a b{color:#fff}
+.cite{display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;border-radius:50%;background:#3a3a3a;font-size:10.500px;color:#cfd8ff;margin-left:4px;vertical-align:1px}
+.src{display:flex;gap:10px;margin:4px 0 14px;flex-wrap:wrap}
+.src div{display:flex;align-items:center;gap:8px;background:#2a2a2a;border:1px solid #3c3c3c;border-radius:12px;padding:8px 12px;font-size:13px;color:#d9d9d9}
+.src .ic{width:16px;height:16px;color:#9db4ff}
+.src small{display:block;color:#8d8d8d;font-size:11.500px}
+.acts{display:flex;gap:6px;color:#bdbdbd;margin-bottom:8px}
+.acts span{width:30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center}
+.acts span:hover{background:#2d2d2d}
+.acts .ic{width:17px;height:17px}
+.chat-in{width:680px;max-width:calc(100% - 48px);padding-bottom:6px}
+.disc{width:100%;text-align:center;font-size:11.500px;color:#858585;padding:6px 0 10px}
+
+/* light theme (default). Dark is kept as the base above and selected with <html data-theme="dark"> */
+html:not([data-theme=dark]){--inv:#fff;color-scheme:light}
+html:not([data-theme=dark]) body{background:#fafafa;color:#242424}
+html:not([data-theme=dark]) .sb{background:#f2f2f2;border-right-color:#e1e1e1}
+html:not([data-theme=dark]) .logo{color:#1f1f1f}
+html:not([data-theme=dark]) .sb-head .tools{color:#4a4a4a}
+html:not([data-theme=dark]) .tabs{background:#e4e4e4}
+html:not([data-theme=dark]) .tabs div{color:#555}
+html:not([data-theme=dark]) .tabs .on{background:#fff;color:#111;border-color:#d6d6d6}
+html:not([data-theme=dark]) .nav-i{color:#2b2b2b}
+html:not([data-theme=dark]) .nav-i.on{background:#e3e3e3}
+html:not([data-theme=dark]) .nav-i:hover{background:#e9e9e9}
+html:not([data-theme=dark]) [data-hs=new-chat] .ic{color:#1f1f1f!important}
+html:not([data-theme=dark]) .me>.ic{color:#555!important}
+html:not([data-theme=dark]) .lbl{color:#777}
+html:not([data-theme=dark]) .rec{color:#3a3a3a}
+html:not([data-theme=dark]) .rec.b{color:#111}
+html:not([data-theme=dark]) .rec.m{color:#8a8a8a}
+html:not([data-theme=dark]) .me-n{color:#222}
+html:not([data-theme=dark]) .me-n em{background:#2b2b2b;color:#fff}
+html:not([data-theme=dark]) .me-s{color:#777}
+html:not([data-theme=dark]) .title{border-bottom-color:#e8e8e8}
+html:not([data-theme=dark]) .wc{color:#444}
+html:not([data-theme=dark]) .model-menu{background:#fff;border-color:#ddd;box-shadow:0 10px 30px rgba(0,0,0,.14)}
+html:not([data-theme=dark]) .mm-h{color:#777}
+html:not([data-theme=dark]) .mm-i:hover,html:not([data-theme=dark]) .mm-i.sel{background:#f0f0f0}
+html:not([data-theme=dark]) .mm-i b{color:#1f1f1f}
+html:not([data-theme=dark]) .mm-i small{color:#777}
+html:not([data-theme=dark]) .mm-i .chk{color:#444}
+html:not([data-theme=dark]) .top-r{color:#444}
+html:not([data-theme=dark]) .top-r .shield{color:#2e9e5b}
+html:not([data-theme=dark]) .composer{background:#fff;border-color:#d9d9d9;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+html:not([data-theme=dark]) .ph{color:#8a8a8a}
+html:not([data-theme=dark]) .ph.has-text{color:#1f1f1f}
+html:not([data-theme=dark]) .plus{color:#555}
+html:not([data-theme=dark]) .seg{background:#ececec}
+html:not([data-theme=dark]) .seg div{color:#555}
+html:not([data-theme=dark]) .seg .on{background:#fff;color:#111;border-color:#d6d6d6}
+html:not([data-theme=dark]) .crow-r{color:#555}
+html:not([data-theme=dark]) .send{color:#1f1f1f}
+html:not([data-theme=dark]) .home h1{color:#1f1f1f}
+html:not([data-theme=dark]) .chip{background:#fff;border-color:#d9d9d9;color:#333}
+html:not([data-theme=dark]) .chip:hover{background:#f3f3f3}
+html:not([data-theme=dark]) .chips .more{color:#666}
+html:not([data-theme=dark]) .u div{background:#ececec}
+html:not([data-theme=dark]) .a{color:#2b2b2b}
+html:not([data-theme=dark]) .a b{color:#111}
+html:not([data-theme=dark]) .cite{background:#e6e9f7;color:#3b4cc0}
+html:not([data-theme=dark]) .src div{background:#fff;border-color:#ddd;color:#333}
+html:not([data-theme=dark]) .src .ic{color:#4f6bed}
+html:not([data-theme=dark]) .src small{color:#777}
+html:not([data-theme=dark]) .acts{color:#666}
+html:not([data-theme=dark]) .acts span:hover{background:#ececec}
+html:not([data-theme=dark]) .disc{color:#888}
+</style>
+
+<div class="app">
+  <aside class="sb" data-hs="sidebar">
+    <div class="sb-head">
+      <div class="logo">Copilot</div>
+      <div class="tools"><svg class="ic"><use href="#i-grid"/></svg><svg class="ic"><use href="#i-compose"/></svg><svg class="ic"><use href="#i-panel"/></svg></div>
+    </div>
+    <div class="tabs" data-hs="tabs"><div class="on">홈</div><div>코드</div></div>
+    <div class="nav" data-hs="nav">
+      <div class="nav-i on" data-hs="new-chat"><svg class="ic" style="color:#f2f2f2"><use href="#i-plus-fill"/></svg>새로 만들기</div>
+      <div class="nav-i" data-hs="nav-search"><svg class="ic"><use href="#i-search"/></svg>검색</div>
+      <div class="nav-i"><svg class="ic"><use href="#i-library"/></svg>라이브러리</div>
+      <div class="nav-i"><svg class="ic"><use href="#i-plugin"/></svg>플러그 인</div>
+      <div class="nav-i"><svg class="ic"><use href="#i-loop"/></svg>자동화</div>
+      <div class="nav-i"><svg class="ic"><use href="#i-folder"/></svg>전자 필기장</div>
+    </div>
+    <div class="lbl">고정됨</div>
+    <div class="nav" data-hs="pinned">
+      <div class="nav-i"><span class="pin-ic" style="background:conic-gradient(from 200deg,#5aa8ff,#a56bff,#5ad1c8,#5aa8ff)"></span>리서치 도구</div>
+      <div class="nav-i"><span class="pin-ic" style="background:linear-gradient(135deg,#ff6bb0,#7b5cff)"></span>분석가</div>
+    </div>
+    <div class="lbl" style="margin-top:22px">최근 항목</div>
+    <div class="recent" data-hs="recent">
+      <div class="rec b">예약 메일 발송 취소 가능 여부</div>
+      <div class="rec b">팀장께 보낸 메일 공개 여부</div>
+      <div class="rec">SharePoint 문서 읽기 가능 여부</div>
+      <div class="rec">내일 고객사 방문 지원 전달법</div>
+      <div class="rec">오늘 Jordan에게 보낸 Teams 메시지 요약</div>
+      <div class="rec">로그인 논의에서 CA 의미</div>
+      <div class="rec">코파일럿 코워크 플러그인 호출 가능 여부</div>
+      <div class="rec">코파일럿 코워크 도구 추가 가능 여부</div>
+      <div class="rec">사내 행사 사진 공유 멘트</div>
+      <div class="rec">RFP 요구사항 기반 제안서 장표 제작</div>
+      <div class="rec">프린터 사용법 메일 찾기</div>
+      <div class="rec m">Reference Slide Deck Skill Request</div>
+      <div class="rec b">Reference Slide Deck</div>
+    </div>
+    <div class="me" data-hs="profile">
+      <div class="av"><svg viewBox="0 0 40 40" width="27" height="27"><rect width="40" height="40" fill="#4d5a78"/><circle cx="20" cy="16" r="7" fill="#d9c3b0"/><path d="M6 40c0-9 6-14 14-14s14 5 14 14z" fill="#e7e9ee"/></svg></div>
+      <div class="me-t"><div class="me-n"><em>업무</em>Alex Kim</div><div class="me-s">M365 Copilot(프리미엄)</div></div>
+      <svg class="ic" style="color:#cfcfcf;width:17px;height:17px"><use href="#i-gear"/></svg>
+    </div>
+  </aside>
+
+  <main class="mn">
+    <div class="title" data-hs-quiet>
+      <div class="wc"><svg viewBox="0 0 12 12"><path d="M1 6h10" stroke="currentColor" fill="none"/></svg></div>
+      <div class="wc"><svg viewBox="0 0 12 12"><rect x="1.500" y="3" width="7" height="7" fill="none" stroke="currentColor"/><path d="M3.500 3V1.500h7V8.500H9" fill="none" stroke="currentColor"/></svg></div>
+      <div class="wc"><svg viewBox="0 0 12 12"><path d="M1.500 1.500l9 9M10.500 1.500l-9 9" stroke="currentColor" fill="none"/></svg></div>
+    </div>
+    <div class="top" data-hs-quiet>
+      <div class="top-l" data-hs="topbar-mode"><span>Work IQ</span><span class="mode" data-hs="model-btn"><span class="l1">자동</span><span class="l2">심층 추론</span><svg class="ic"><use href="#i-chev"/></svg>
+        <div class="model-menu" data-hs="model-menu">
+          <div class="mm-h">응답 방식</div>
+          <div class="mm-i sel" data-hs="m-auto"><div><b>자동</b><small>질문에 맞게 속도와 깊이를 조절합니다</small></div><span class="chk">✓</span></div>
+          <div class="mm-i" data-hs="m-quick"><div><b>빠른 응답</b><small>간단한 질문에 즉시 답합니다</small></div></div>
+          <div class="mm-i" data-hs="m-deep"><div><b>심층 추론</b><small>복잡한 분석에 시간을 더 들입니다</small></div></div>
+        </div></span></div>
+      <div class="top-r"><svg class="ic shield" data-hs="shield"><use href="#i-shield"/></svg><svg class="ic"><use href="#i-chat"/></svg><svg class="ic"><use href="#i-dots"/></svg></div>
+    </div>
+
+    <div class="stage">
+      <!-- HOME -->
+      <section class="screen home active" data-screen="home">
+        <h1 data-hs-keep>무엇을 도와드릴까요?</h1>
+        <div class="col composer" data-hs="composer" data-hs-keep>
+          <div class="ph" data-typeable data-placeholder="Copilot에 메시지 보내기"></div>
+          <div class="crow">
+            <div class="crow-l"><svg class="ic plus"><use href="#i-plus"/></svg>
+              <div class="seg" data-hs="mode-toggle"><div class="on">채팅</div><div>Cowork</div></div></div>
+            <div class="crow-r"><svg class="ic mic"><use href="#i-mic"/></svg><svg class="ic wave"><use href="#i-wave"/></svg><span class="send" data-hs="send"><svg class="ic"><use href="#i-send"/></svg></span></div>
+          </div>
+        </div>
+        <div class="chips" data-hs="chips" data-hs-keep>
+          <div class="chip">Executive Briefings</div><div class="chip">Knowledge Base Curation</div><div class="chip">Computer and mathematical</div>
+          <div class="more"><svg class="ic"><use href="#i-dots"/></svg></div>
+        </div>
+      </section>
+
+      <!-- CHAT -->
+      <section class="screen chat" data-screen="chat">
+        <div class="scroll"><div class="msgs" data-hs-keep>
+          <div class="u"><div>다음 주 고객사 방문 일정 요약해줘</div></div>
+          <div class="a" data-hs="answer">
+            <div data-hs="answer-body">
+              <p>다음 주 고객사 방문 일정을 정리했어요.</p>
+              <ol>
+                <li><b>월 10:00 – Contoso 본사 킥오프</b> · 참석자 5명<span class="cite">1</span></li>
+                <li><b>수 14:00 – Fabrikam 데모 세션</b> · 사전 자료 공유 필요<span class="cite">2</span></li>
+                <li><b>금 11:00 – Northwind 주간 점검</b> · 온라인 회의<span class="cite">1</span></li>
+              </ol>
+            </div>
+            <div class="src" data-hs="sources">
+              <div><svg class="ic"><use href="#i-mail"/></svg><span>Outlook 일정<small>고객 방문 – 주간 계획</small></span></div>
+              <div><svg class="ic"><use href="#i-teams"/></svg><span>Teams 채팅<small>방문 준비 논의</small></span></div>
+            </div>
+            <div class="acts" data-hs="actions">
+              <span><svg class="ic"><use href="#i-copy"/></svg></span><span><svg class="ic"><use href="#i-up"/></svg></span><span><svg class="ic"><use href="#i-down"/></svg></span><span><svg class="ic"><use href="#i-share"/></svg></span>
+            </div>
+          </div>
+        </div></div>
+        <div class="chat-in"><div class="col composer sm" style="width:100%;max-width:none" data-hs="composer-chat" data-hs-keep>
+          <div class="ph" data-placeholder="후속 질문을 입력하세요"></div>
+          <div class="crow"><div class="crow-l"><svg class="ic plus"><use href="#i-plus"/></svg></div><div class="crow-r"><svg class="ic mic"><use href="#i-mic"/></svg><svg class="ic wave"><use href="#i-wave"/></svg></div></div>
+        </div></div>
+        <div class="disc" data-hs-quiet>AI가 생성한 콘텐츠는 오류가 있을 수 있습니다. 중요한 정보는 확인하세요.</div>
+      </section>
+    </div>
+  </main>
+</div>
